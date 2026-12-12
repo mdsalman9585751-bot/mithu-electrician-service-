@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>মিঠু ইলেকট্রিশিয়ান সার্ভিস — তাড়াইল, কিশোরগঞ্জ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, "Noto Sans Bengali", sans-serif; }
+    body { background: #f1f5f9; color: #0f172a; line-height: 1.65; }
+    .hero {
+      background: linear-gradient(145deg, #070d19, #0f172a);
+      color: #f8fafc;
+      padding: 28px 16px 34px;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; }
+    .hero h1 { font-size: 24px; color: #f8fafc; margin-bottom: 6px; }
+    .hero .sub { font-size: 14px; color: #cbd5e1; margin-bottom: 10px; }
+    .phones { font-size: 14px; color: #fbbf24; font-weight: 600; margin-bottom: 8px; }
+    .addr { font-size: 13px; color: #94a3b8; margin-bottom: 18px; }
+    .btn-row { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-gold { background: #eab308; color: #0f172a; }
+    .btn-blue { background: #2563eb; color: #ffffff; }
+    .btn-green { background: #16a34a; color: #ffffff; width: 100%; padding: 12px; font-size: 15px; }
+    .main { max-width: 860px; margin: 18px auto 36px; padding: 0 14px; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    }
+    .pill-green {
+      background: #dcfce7;
+      color: #166534;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    .pill-amber {
+      background: #fef3c7;
+      color: #92400e;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+    h2 { font-size: 19px; color: #0f172a; margin-bottom: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-top: 12px; }
+    .box {
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 14px;
+      background: #f8fafc;
+    }
+    .box h3 { font-size: 15px; color: #1d4ed8; margin-bottom: 6px; }
+    .box p { font-size: 13px; color: #475569; }
+    .form-group { margin-bottom: 12px; }
+    label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .helper-reply {
+      margin-top: 10px;
+      padding: 12px;
+      background: #eff6ff;
+      border-left: 4px solid #1d4ed8;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .notice {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #fde047;
+      font-weight: 600;
+    }
+    footer { text-align: center; font-size: 13px; color: #64748b; padding: 14px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>প্রোঃ মোঃ মিঠু — লাইসেন্স প্রাপ্ত ইলেকট্রিশিয়ান ও স্যানিটারি ফিটিংস</h1>
+      <div class="sub">বাড়ি, দোকান ও প্রতিষ্ঠানের নিরাপদ ইলেকট্রিক্যাল ও স্যানিটারি কাজের বিশ্বস্ত সমাধান</div>
+      <div class="phones">কল করুন: 01353-114588 • 01815-047053</div>
+      <div class="addr">কল্লা, রাহেলা, কুড়ের পাড় বাজার ও বাজার রোড, তাড়াইল, কিশোরগঞ্জ</div>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="#booking">সার্ভিস বুকিং করুন</a>
+        <button class="btn btn-blue" type="button" onclick="copyShareText()">লিংক / পোস্ট কপি</button>
+      </div>
+      <div id="copyMsg" class="notice" style="display:none;"></div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="card">
+      <div class="pill-green">✓ লাইসেন্স প্রাপ্ত ইলেকট্রিশিয়ান ও স্যানিটারি ফিটিংস</div>
+      <div class="pill-amber">★ চূড়ান্ত ডিল ও অর্ডার কনফার্মেশন: প্রোঃ মোঃ মিঠু</div>
+      <h2>বাড়ি, দোকান ও প্রতিষ্ঠানের ইলেকট্রিক্যাল ও স্যানিটারি কাজের বিশ্বস্ত সমাধান</h2>
+      <p style="font-size:14px; color:#334155;">
+        নতুন ও পুরাতন হাউস ওয়্যারিং, সিলিং ফ্যান/লাইট/সকেট ফিটিংস, মোটর কন্ট্রোল বক্স, নতুন মিটার সংযোগ আবেদন ও ওয়্যারিং রিপোর্ট সহায়তা এবং স্যানিটারি ফিটিংস—প্রাথমিক তথ্য ও বুকিংয়ের আবেদন সহজ করে দেয়, আর চূড়ান্ত রেট/দরদাম ও অর্ডার নিশ্চিত করা হয় আলোচনার মাধ্যমে।
+      </p>
+
+      <div class="grid">
+        <div class="box">
+          <h3>ইলেকট্রিক্যাল ও ওয়্যারিং</h3>
+          <p>নিরাপদ হাউস ও দোকান ওয়্যারিং, ডিবি বক্স, ব্রেকার, মোটর কন্ট্রোল বক্স এবং জরুরি ত্রুটি মেরামত।</p>
+        </div>
+        <div class="box">
+          <h3>নতুন মিটার সহায়তা</h3>
+          <p>নতুন মিটার সংযোগের আবেদন, ওয়্যারিং রিপোর্ট ও প্রাথমিক প্রস্তুতি বিষয়ে সঠিক দিকনির্দেশনা।</p>
+        </div>
+        <div class="box">
+          <h3>স্যানিটারি ফিটিংস</h3>
+          <p>পানির লাইন, মোটর সংযোগ, ট্যাপ, কল ও স্যানিটারি ফিটিংসের কাজ।</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>দ্রুত প্রাথমিক সহায়তা গাইড</h2>
+      <div class="form-group">
+        <label for="topicSelect">আপনার কোন বিষয়ে প্রাথমিক ধারণা দরকার?</label>
+        <select id="topicSelect" onchange="showHelper()">
+          <option value="">-- একটি বিষয় নির্বাচন করুন --</option>
+          <option value="meter">নতুন মিটার সংযোগের প্রস্তুতি</option>
+          <option value="wiring">বাড়ির ওয়্যারিং ও লোড পরিকল্পনা</option>
+          <option value="short">শর্ট সার্কিট বা ব্রেকার ট্রিপ করলে করণীয়</option>
+        </select>
+      </div>
+      <div id="helperBox" class="helper-reply" style="display:none;"></div>
+    </section>
+
+    <section id="booking" class="card">
+      <h2>সার্ভিস বুকিং / অনুসন্ধান পাঠান</h2>
+      <form onsubmit="sendBooking(event)">
+        <div class="form-group">
+          <label for="bName">আপনার নাম *</label>
+          <input id="bName" type="text" required placeholder="নাম লিখুন" />
+        </div>
+        <div class="form-group">
+          <label for="bPhone">মোবাইল নম্বর *</label>
+          <input id="bPhone" type="tel" required placeholder="যেমন: 017XXXXXXXX" />
+        </div>
+        <div class="form-group">
+          <label for="bArea">এলাকা / ঠিকানা *</label>
+          <input id="bArea" type="text" required placeholder="যেমন: কুড়ের পাড় বাজার, তাড়াইল" />
+        </div>
+        <div class="form-group">
+          <label for="bService">কাজের ধরন *</label>
+          <select id="bService" required>
+            <option value="হাউস / দোকান ওয়্যারিং">হাউস / দোকান ওয়্যারিং</option>
+            <option value="নতুন মিটার সংযোগ সহায়তা">নতুন মিটার সংযোগ সহায়তা</option>
+            <option value="স্যানিটারি ফিটিংস">স্যানিটারি ফিটিংস</option>
+            <option value="মোটর / ত্রুটি মেরামত">মোটর / ত্রুটি মেরামত</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="bNote">কাজের বিবরণ ও সময়</label>
+          <textarea id="bNote" rows="3" placeholder="কী কাজ করাতে চান এবং কখন যোগাযোগ করলে ভালো হয় তা লিখুন..."></textarea>
+        </div>
+        <button class="btn btn-green" type="submit">হোয়াটসঅ্যাপে বুকিং তথ্য পাঠান</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    মিঠু ইলেকট্রিশিয়ান সার্ভিস • প্রোঃ মোঃ মিঠু • কল্লা, রাহেলা, কুড়ের পাড় বাজার ও বাজার রোড, তাড়াইল, কিশোরগঞ্জ
+  </footer>
+
+  <script>
+    const WA_NUMBER = "8801353114588";
+
+    function showHelper() {
+      const val = document.getElementById("topicSelect").value;
+      const box = document.getElementById("helperBox");
+      const replies = {
+        meter: "নতুন মিটার সংযোগের জন্য প্রয়োজনীয় কাগজপত্র, নির্ধারিত স্থান এবং ঘরের ভেতরের ওয়্যারিং প্রস্তুত রাখা দরকার। বিস্তারিত তথ্যের জন্য নিচের বুকিং ফর্মে আপনার এলাকা ও প্রয়োজন লিখে পাঠান।",
+        wiring: "ঘরের রুম সংখ্যা, ফ্যান-লাইট এবং ফ্রিজ বা মোটরের মতো লোড অনুযায়ী তারের সাইজ ও সার্কিট ব্রেকার ঠিক করা হয়। কাজের জায়গা দেখে সঠিক পরামর্শ দেওয়া হবে।",
+        short: "হঠাৎ ব্রেকার পড়ে গেলে বা পোড়া গন্ধ পেলে সাথে সাথে মেইন সুইচ/ব্রেকার বন্ধ রাখুন এবং ভেজা হাতে কোনো সুইচ বা তার স্পর্শ করবেন না। দ্রুত বিস্তারিত লিখে পাঠান।"
+      };
+      if (!val) {
+        box.style.display = "none";
+        return;
+      }
+      box.textContent = replies[val];
+      box.style.display = "block";
+    }
+
+    function copyShareText() {
+      const text =
+        "মিঠু ইলেকট্রিশিয়ান ও স্যানিটারি ফিটিংস (প্রোঃ মোঃ মিঠু)\n" +
+        "ঠিকানা: কল্লা, রাহেলা, কুড়ের পাড় বাজার ও বাজার রোড, তাড়াইল, কিশোরগঞ্জ\n" +
+        "যোগাযোগ: 01353-114588, 01815-047053\n" +
+        "লিংক: " + window.location.href;
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          const el = document.getElementById("copyMsg");
+          el.textContent = "লিংক ও যোগাযোগের তথ্য কপি হয়েছে!";
+          el.style.display = "block";
+        });
+      }
+    }
+
+    function sendBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById("bName").value.trim();
+      const phone = document.getElementById("bPhone").value.trim();
+      const area = document.getElementById("bArea").value.trim();
+      const service = document.getElementById("bService").value;
+      const note = document.getElementById("bNote").value.trim();
+
+      const msg =
+        "*নতুন বুকিং অনুরোধ — মিঠু ইলেকট্রিশিয়ান সার্ভিস*\n" +
+        "নাম: " + name + "\n" +
+        "মোবাইল: " + phone + "\n" +
+        "ঠিকানা: " + area + "\n" +
+        "কাজের ধরন: " + service + "\n" +
+        "বিবরণ: " + (note || "উল্লেখ নেই");
+
+      window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+    }
+  </script>
+</body>
+</html>
